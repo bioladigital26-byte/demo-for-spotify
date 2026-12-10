@@ -1,0 +1,6 @@
+{
+  "name": "Spotify Web Player",
+  "description": "A sleek dark-mode music streaming web player with personalized mixes, live audio synthesis, interactive playlists, lyrics, and queue management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
